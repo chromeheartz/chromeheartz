@@ -32,3 +32,7 @@ assert '<a href="https://x/p">p/</a>' in store_block and '<a href="https://store
 assert store_block.index("app/") < store_block.index("p/")
 assert "~/study" not in terminal_block([repo("p")], {**conf, "study": []})
 print("ok")
+
+ordered = terminal_block([repo("p"), repo("s"), repo("new")], {**conf, "order": ["new", "p"]})
+names = [l.split('">')[1].split("/<")[0] for l in ordered.split("\n")[1:] if '">' in l]
+assert names[:2] == ["new", "p"], names

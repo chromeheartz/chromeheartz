@@ -53,8 +53,11 @@ def terminal_block(repos, conf):
     """Repos arrive sorted by last push. A new repo lands in ~/projects with its GitHub description.
 
     `extra` pins projects that have no public repo, and `stores` appends a store link after the description.
+    `order` lists names to show first, in that order; the rest follow by last push.
     """
     shown = conf.get("extra", []) + [r for r in repos if not r["fork"] and r["name"] not in conf["hide"]]
+    rank = {name: i for i, name in enumerate(conf.get("order", []))}
+    shown.sort(key=lambda r: rank.get(r["name"], len(rank)))  # stable: unlisted keep push order
     stores = conf.get("stores", {})
     width = max(len(r["name"]) for r in shown) + 2
 
