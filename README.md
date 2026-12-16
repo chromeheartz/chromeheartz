@@ -14,9 +14,14 @@
 <!-- projects:end -->
 
 <!-- opensource:start -->
-<pre>@tanstack/query
+<pre>
+@tanstack/query
 <a href="https://github.com/TanStack/query/pull/12692/changes/1c266922af79a2fa2ec7ca57da389dc29ba70d0e">docs(framework/angular/guides): add the 'polling' guide</a>
 <a href="https://github.com/TanStack/query/pull/12619/changes/2b9fc62efe048009085dbff705bbb5b7a13fc71b">docs(framework/{preact,react,solid}/guides): fix the "wont" typo to "won't"</a>
+
+@chakra-ui/panda
+<a href="https://github.com/chakra-ui/panda/pull/4172#pullrequestreview-6361452745">docs: fix typos in the v2 docs</a>
+
 </pre>
 <!-- opensource:end -->
 
