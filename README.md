@@ -1,5 +1,6 @@
+<a href="https://school.programmers.co.kr/learn/challenges"><img src="https://api.programmers-badge.jh8459.com/badge/c2ee0fc10ad6.svg" alt="프로그래머스 스킬 체크 레벨"></a>
 <p><img src="./status.svg" width="420" alt="utaro 상태창"> <a href="https://github.com/chromeheartz/merry-gitmas"><img src="./profile-tree.svg" width="350" alt="커밋으로 자라는 픽셀 트리"></a></p>
-<a href="https://school.programmers.co.kr/learn/challenges"><img src="https://api.programmers-badge.jh8459.com/badge/feec7c062dd8.svg" alt="프로그래머스 스킬 체크 레벨"></a>
+
 <!-- projects:start -->
 <pre>$ ls ~/projects
 <a href="https://apps.apple.com/kr/app/%EC%B0%A9%EC%B0%A9-%EB%8B%A8%EC%96%B4%EC%9E%A5/id6835701248">chakuchaku/</a>     TS    일본어 독서 단어장 · <a href="https://apps.apple.com/kr/app/%EC%B0%A9%EC%B0%A9-%EB%8B%A8%EC%96%B4%EC%9E%A5/id6835701248">App Store ↗</a>
