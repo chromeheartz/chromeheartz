@@ -1,4 +1,4 @@
-<a href="https://school.programmers.co.kr/learn/challenges"><img src="https://api.programmers-badge.jh8459.com/badge/c2ee0fc10ad6.svg" alt="프로그래머스 스킬 체크 레벨"></a>
+<!--<a href="https://school.programmers.co.kr/learn/challenges"><img src="https://api.programmers-badge.jh8459.com/badge/c2ee0fc10ad6.svg" alt="프로그래머스 스킬 체크 레벨"></a>-->
 <p><img src="./status.svg" width="420" alt="utaro 상태창"> <a href="https://github.com/chromeheartz/merry-gitmas"><img src="./profile-tree.svg" width="350" alt="커밋으로 자라는 픽셀 트리"></a></p>
 
 <!-- projects:start -->
